@@ -8,14 +8,14 @@ over 4 ends, 4 stones per team per end.
 
 ## What the screenshots show
 
-- `screenshots/01-title.png` — title screen over a staged house with
+- `screenshots/01-title.jpg` — title screen over a staged house with
   stones from both teams and a brush trail.
-- `screenshots/02-aiming.png` — aiming with the dotted curl-preview
+- `screenshots/02-aiming.jpg` — aiming with the dotted curl-preview
   path, stones from both teams in and around the house, and the HUD
   showing END, HAMMER, SCORE and stones left.
-- `screenshots/03-sweeping.png` — a stone in motion being swept, with
+- `screenshots/03-sweeping.jpg` — a stone in motion being swept, with
   the brush and its polished trail on the ice.
-- `screenshots/04-end-score.png` — end scoring and the scoreboard.
+- `screenshots/04-end-score.jpg` — end scoring and the scoreboard.
 
 ## Design notes
 
@@ -36,5 +36,6 @@ over 4 ends, 4 stones per team per end.
 ## Tech
 
 Single self-contained `game/index.html` (inline CSS/JS, canvas),
-zero network requests and zero external assets. `main.ts` is a small
-Node 22 entry point that verifies the game file. MIT licensed.
+zero network requests and zero external assets. `main.ts` is the Node 22
+entry point that copies the game and screenshots to the output and
+writes `dossier.json` with the vendored make.fun library. MIT licensed.

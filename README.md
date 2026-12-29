@@ -51,8 +51,9 @@ node main.ts
 ## Layout
 
 - `game/index.html` — the whole game (inline CSS/JS, canvas rendering).
-- `main.ts` — tiny Node entry that prints game info and verifies the
-  game file exists.
+- `main.ts` — Node entry that hands the game in: copies `game/` and
+  `screenshots/` to the output directory and writes `dossier.json`
+  with the vendored make.fun library in `vendor/makefun-game.ts`.
 - `screenshots/` — captures of the running game.
 
 ## License
